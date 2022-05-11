@@ -8,5 +8,5 @@
 |--|--|--|
 |dadqlw|daasda|Adafas|
 
-![Alt Text](imgurl)
+
 ![An image for github](https://sigcse2020.sigcse.org/images/supporters/200s/github-education-200.png)
