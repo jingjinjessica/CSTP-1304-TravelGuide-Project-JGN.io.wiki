@@ -1,4 +1,4 @@
-# Welcome to the 1304-project wiki!
+# Welcome to CSTP 1304 Travel Guide Project
 ## Ideation
 ## Research
 ## Storyboard
