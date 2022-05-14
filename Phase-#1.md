@@ -3,11 +3,14 @@
 
 Before the internet was created, preparing for travel was difficult. People had to go to travel agencies in-person for the best offers, browsing through any travel catalogs to get the correct information, and even buying flight tickets was time-consuming as people would have to buy them early at the airline's office. But as time went on, the internet soon came along with technologies, making traveling so much easier. 
 
-When it comes to creating a travel plan, people would often think about how to balance their budget usage while enjoying the trip at the same time. With our travel guide application, people will get the best locations according to their preferences.
+When it comes to creating a travel plan, people would often think about how to balance their budget usage while enjoying the trip at the same time. According to the article (Marvin, 2019), some people had difficulties booking a vacation, and not only that, but people also had problems with the limited amount of travel options. Thus, with our travel guide application, people can get the best locations according to their preferences.
 
 The travel guide application will have different sections: a list showing all the tourist spots people can visit,  a visual map showing all recommended accommodations and public transport, and a merchandise store where people can buy items as a souvenir.
 
 People who use the application will get a brief history of each tourist location they visit which gives a learning experience to any tourist or locals. It's a user-friendly application and saves both time and money consumption.
+
+References:
+Marvin, R. (2019, September 13). The Pros and Cons of Travel Apps and Websites. PCMAG. https://www.pcmag.com/news/the-pros-and-cons-of-travel-apps-and-websites#:%7E:text=A%20recent%20survey%20found%20that%2059%20percent%20of,worth%20it.%20By%20Rob%20Marvin%20September%2013%2C%202019
 
 ## Research
 ## Storyboard
