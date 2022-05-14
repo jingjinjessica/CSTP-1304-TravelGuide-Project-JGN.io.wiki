@@ -10,7 +10,8 @@ The travel guide application will have different sections: a list showing all th
 People who use the application will get a brief history of each tourist location they visit which gives a learning experience to any tourist or locals. It's a user-friendly application and saves both time and money consumption.
 
 References: \
-Marvin, R. (2019, September 13). The Pros and Cons of Travel Apps and Websites. PCMAG. https://www.pcmag.com/news/the-pros-and-cons-of-travel-apps-and-websites#:%7E:text=A%20recent%20survey%20found%20that%2059%20percent%20of,worth%20it.%20By%20Rob%20Marvin%20September%2013%2C%202019 \\
+Marvin, R. (2019, September 13). The Pros and Cons of Travel Apps and Websites. PCMAG. https://www.pcmag.com/news/the-pros-and-cons-of-travel-apps-and-websites#:%7E:text=A%20recent%20survey%20found%20that%2059%20percent%20of,worth%20it.%20By%20Rob%20Marvin%20September%2013%2C%202019 
+
 T. (2020, April 1). How did we travel before internet? – Chapter 1. eDreams Travel Blog. https://www.edreams.com/blog/travel-before-internet/
 
 ## Research
