@@ -17,7 +17,7 @@ T. (2020, April 1). How did we travel before internet? – Chapter 1. eDreams Tr
 ## Research
 ## Storyboard
 ## Persona
-**References: \**
+**References:** \
 Xtensio. (n.d.). User Persona. https://xtensio.com/user-persona-template/
 
 ## Scenario Maps
