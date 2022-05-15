@@ -18,5 +18,6 @@ T. (2020, April 1). How did we travel before internet? – Chapter 1. eDreams Tr
 ## Storyboard
 ## Persona
 ## Scenario Maps
+![Persona #1](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/ce2193ffb0f8b33bffe113823ba0012ab8401583/Journey_Map/Project_Journey_Map.JPG)
 ## Meeting Minutes
 ## Contributions
