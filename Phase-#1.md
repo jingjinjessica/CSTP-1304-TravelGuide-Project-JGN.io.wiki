@@ -17,12 +17,15 @@ T. (2020, April 1). How did we travel before internet? – Chapter 1. eDreams Tr
 ## Research
 ## Storyboard
 ## Persona
+![Persona #1](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/persona/PersonaNicole.jpg)
+![Persona #2](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/persona/PersonaGina.jpg)
+![Persona #3](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/persona/PersonaJessica.jpg)
 **References:** \
 Xtensio. (n.d.). User Persona. https://xtensio.com/user-persona-template/
 
 ## Scenario Maps
 ![Persona #1](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/ce2193ffb0f8b33bffe113823ba0012ab8401583/Journey_Map/Project_Journey_Map.JPG)
-![Persona #2](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Journey_Map/Project_Journey_Map_Bible.jpg)
+![Joureny-Map #2](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Journey_Map/Project_Journey_Map_Bible.jpg)
 **References:** \
 Free Customer Journey Map Templates. (n.d.). EDIT.Org. https://edit.org/blog/free-customer-journey-map-templates
 
