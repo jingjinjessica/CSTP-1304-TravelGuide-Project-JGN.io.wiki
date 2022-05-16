@@ -3,6 +3,8 @@
 ## Work Distribution:
 <detail>
   <summary>
+  Nicole
+    Ideation
   </summary>
 </detail>
 ## Ideation
