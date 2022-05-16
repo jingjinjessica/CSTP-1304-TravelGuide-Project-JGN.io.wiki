@@ -6,7 +6,7 @@
   * Persona * 1
   * Journey Map * 1
 * Tze Ching
-  * Storyboard
+  * Story Board
   * Persona * 1
   * Journey Map * 1
 * Jessica
