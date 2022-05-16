@@ -53,5 +53,6 @@ Free Customer Journey Map Templates. (n.d.). EDIT.Org. https://edit.org/blog/fre
 ## Contributions
 |Member|Mark|Comment|Work Contributed|
 |--|--|--|--|
-|cell1|cell2|cell3|cell4|
-|cell5|cell6|cell7|cell8|
+|Nicole|cell2|cell3|cell4|
+|Tze Ching|cell6|cell7|cell8|
+|Jessica|cell6|cell7|cell8|
