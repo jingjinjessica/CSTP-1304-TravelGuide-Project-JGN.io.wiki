@@ -1,6 +1,10 @@
 # Welcome to CSTP 1304 Travel Guide Project
 
 ## Work Distribution:
+* Nicole
+  * Ideation
+  * Persona * 1
+  * Joureny Map * 1
 
 ## Ideation
 
