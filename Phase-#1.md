@@ -1,4 +1,7 @@
 # Welcome to CSTP 1304 Travel Guide Project
+
+## Work Distribution:
+
 ## Ideation
 
 Before the internet was created, preparing for travel was difficult. People had to go to travel agencies in-person for the best offers, browsing through any travel catalogs to get the correct information, and even buying flight tickets was time-consuming as people would have to buy them early at the airline's office. But as time went on, the internet soon came along with technologies, making traveling so much easier. 
