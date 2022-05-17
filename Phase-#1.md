@@ -41,16 +41,16 @@ Compared to other apps, our app features more public transportation recommendati
 
 ![Research #6](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/8e0b66248c6bcecce94b12f5ff3a6034cd7bb13e/ResearchGraph/6.jpg)
 
-|JGN's Application|Tripadvisor|Longly Planet|Wanderlog|
-|Website|--|--|
-|Mobile App|cell2|cell3|
-|Personalized Route|cell5|cell6|
-|Top Picks|
-|Public Transport|
-|Nearby Merchants|
-|Booking & Payment|
-|Planning format|
-|Post Experience|
+|--|JGN's Application | Tripadvisor | Longly Planet | Wanderlog |
+|Website|Yes|Yes|Yes|Yes|
+|Mobile App|Yes|Yes|No|Yes|
+|Personalized |Route|Yes|Yes|No|Yes|
+|Top Picks|Yes|Yes|Yes|Yes|
+|Public Transport|Yes|No|No|No|
+|Nearby Merchants|Yes|No|No|No|
+|Booking & Payment|Yes|Yes|No|Yes|
+|Planning format|List & Map|List & Map|List |List &Map|
+|Post Experience|Yes|Yes|No|Yes|
 
 Tripadvisor is a very popular and popular travel application. It recommends popular attractions, hotels, and restaurants, and users can book and pay online and see real reviews from other users. TripAdvisor supports users to make their travel plans and save and share them with others.
 It's a pretty mature program, but the downside is that users need to jump to a third-party app if they want to get directions between two locations, which can be inconvenient. We noticed that Tripadvisor's map cannot recommend stores near the destination point. This means that if users want to check out businesses near their destination it is very difficult and they may need to find the desired store again and judge it.
