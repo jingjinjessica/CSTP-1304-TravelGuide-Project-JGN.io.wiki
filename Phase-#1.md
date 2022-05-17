@@ -83,7 +83,7 @@ Free Customer Journey Map Templates. (n.d.). EDIT.Org. https://edit.org/blog/fre
 ## Meeting Minutes
 |First meeting|Second meeting|Third meeting|Fourth meeting|
 |--|--|--|--|
-|Date:May/05|Date:May/11|Date: May/13|Date: May/16|
+|Date: May/06|Date: May/11|Date: May/13|Date: May/16|
 |Discuss and decide the idea|Assign the task and find the tool|Confirm the progress of each task|Check and revise the final content|
 
 ## Contributions
