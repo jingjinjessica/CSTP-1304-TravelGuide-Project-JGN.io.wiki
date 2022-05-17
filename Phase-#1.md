@@ -41,7 +41,8 @@ Compared to other apps, our app features more public transportation recommendati
 
 ![Research #6](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/8e0b66248c6bcecce94b12f5ff3a6034cd7bb13e/ResearchGraph/6.jpg)
 
-|--|JGN's Application | Tripadvisor | Longly Planet | Wanderlog |
+|--|JGN's Application|Tripadvisor|Longly Planet|Wanderlog|
+|--|--|--|--|--|
 |Website|Yes|Yes|Yes|Yes|
 |Mobile App|Yes|Yes|No|Yes|
 |Personalized |Route|Yes|Yes|No|Yes|
