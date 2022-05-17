@@ -90,5 +90,5 @@ Free Customer Journey Map Templates. (n.d.). EDIT.Org. https://edit.org/blog/fre
 |Member|Mark|Comment|Work Contributed|
 |--|--|--|--|
 |Nicole|cell2|cell3|Ideation,Persona * 1,Journey Map * 1|
-|Tze Ching|cell6|cell7|Story Board,Persona * 1,Journey Map * 1|
+|Tze Ching|cell6|Because of the tight schedule, worked with Nicole and Jessica to revise the content of the story board.|Story Board,Persona * 1,Journey Map * 1|
 |Jessica|cell6|cell7|Research, Persona * 1, Journey Map * 1|
