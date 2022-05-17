@@ -17,6 +17,12 @@ T. (2020, April 1). How did we travel before internet? – Chapter 1. eDreams Tr
 
 ## Research
 ## Storyboard
+![Story Board #1](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Story%20Board/storyboard1.JPG)
+![Story Board #2](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Story%20Board/storyboard2.JPG)
+![Story Board #3](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Story%20Board/storyboard3.JPG)
+![Story Board #4](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Story%20Board/storyboard4.JPG)
+![Story Board #5](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Story%20Board/storyboard5.JPG)
+![Story Board #6](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Story%20Board/storyboard6.JPG)
 ## Persona
 ![Persona #1](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/persona/PersonaNicole.jpg)
 ![Persona #2](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/persona/PersonaGina.jpg)
@@ -25,7 +31,7 @@ T. (2020, April 1). How did we travel before internet? – Chapter 1. eDreams Tr
 Xtensio. (n.d.). User Persona. https://xtensio.com/user-persona-template/
 
 ## Journey Map
-![Persona #1](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/ce2193ffb0f8b33bffe113823ba0012ab8401583/Journey_Map/Project_Journey_Map.JPG)
+![Journey Map #1](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/ce2193ffb0f8b33bffe113823ba0012ab8401583/Journey_Map/Project_Journey_Map.JPG)
 ![Journey-Map #2](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN/blob/main/Journey_Map/Project_Journey_Map_Bible.jpg)
 **References:** \
 Free Customer Journey Map Templates. (n.d.). EDIT.Org. https://edit.org/blog/free-customer-journey-map-templates
