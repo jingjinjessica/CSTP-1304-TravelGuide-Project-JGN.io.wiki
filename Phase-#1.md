@@ -81,8 +81,7 @@ Xtensio. (n.d.). User Persona. https://xtensio.com/user-persona-template/
 Free Customer Journey Map Templates. (n.d.). EDIT.Org. https://edit.org/blog/free-customer-journey-map-templates
 
 ## Meeting Minutes
-|Heading 1|Heading 2|Heading 3|
-|--|--|--|
+|First meeting|Second meeting|Third meeting|Fourth meeting|
 |cell1|cell2|cell3|
 |cell4|cell5|cell6|
 
