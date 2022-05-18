@@ -8,5 +8,5 @@
 |Time|02:14pm|
 |Q1. What have we finished?|Phase1 Finalization|
 |Q2. What is our next task?|Design our hifi wireframe|
-|Q3. What are we stuck on?|Finalizing lifi wireframe|
+|Q3. What are we stuck on?|Finalizing lowfi wireframe|
 
