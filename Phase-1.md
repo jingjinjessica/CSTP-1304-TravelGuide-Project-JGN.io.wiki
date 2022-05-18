@@ -53,14 +53,14 @@ Compared to other apps, our app features more public transportation recommendati
 |Planning format|List & Map|List & Map|List |List &Map|
 |Post Experience|Yes|Yes|No|Yes|
 
-We found very popular travel guide sites on the web(reference 1) and they are　"Tripadvisor"(reference 3), "Wanderlog"(reference 2), and "Logelyplanet"(reference 4). Tripadvisor is a very popular and popular travel application. It recommends popular attractions, hotels, and restaurants, and users can book and pay online and see real reviews from other users. TripAdvisor supports users to make their travel plans and save and share them with others.
+Based on the recommendations in the VINCEJ article（VINCEJ, 2022） we have chosen these three travel guide sites as references, they are　"Tripadvisor"(reference 3), "Wanderlog"(reference 2), and "Logelyplanet"(reference 4). Tripadvisor is a very popular and popular travel application. It recommends popular attractions, hotels, and restaurants, and users can book and pay online and see real reviews from other users. TripAdvisor supports users to make their travel plans and save and share them with others.
 It's a pretty mature program, but the downside is that users need to jump to a third-party app if they want to get directions between two locations, which can be inconvenient. We noticed that Tripadvisor's map cannot recommend stores near the destination point. This means that if users want to check out businesses near their destination it is very difficult and they may need to find the desired store again and judge it.
 
 The other two applications we compared are "Wanderlog" and "Lonelyplanet". Wanderlog is a program very similar to Tripadvisor, so it has the same shortcomings. Lonelyplanet is more like a quick travel guide, where users can get a lot of local information, but they use this app to make their travel routes. In addition, users cannot use this app to make hotel reservations, buy airline tickets, and do other activities.
 Although the above three apps are all very popular nowadays and they have many users, they still have some shortcomings. For those travelers who prefer public transportation, our app will be a better choice. Users will save time in finding routes on third-party apps. The nearby merchant recommendation feature will help users reduce the hassle of repeatedly searching for merchants and determining locations.
 
 References:
-1. https://www.travelinglifestyle.net/best-travel-planning-apps/
+VINCEJ,V. (2022,MARCH 16).13 Best TRAVEL Planner APPs For Your Next Trip in 2022.travelinglifestyle. https://www.travelinglifestyle.net/best-travel-planning-apps/
 2. https://wanderlog.com/home
 3. https://www.tripadvisor.ca/
 4. https://www.lonelyplanet.com/
