@@ -1,1 +1,6 @@
-![image](https://github.com/jingjinjessica/1304-project/blob/cf36549327de829156fe900429019371f233bed5/letter.jpg)
+## Phase2
+
+##Meeting minutes
+|First Meeting|Second Meeting||||
+|--|--|--|--|--|
+
