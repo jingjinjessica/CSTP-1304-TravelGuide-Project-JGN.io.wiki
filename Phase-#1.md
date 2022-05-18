@@ -91,4 +91,4 @@ Free Customer Journey Map Templates. (n.d.). EDIT.Org. https://edit.org/blog/fre
 |--|--|--|--|
 |Nicole|3|Worked on the ideation, persona, and journey map. Reviewed the storyboard with Jessica and Gina along with Jessica's research|Ideation, Persona * 1, Journey Map * 1|
 |Tze Ching|3|Because of the tight schedule, worked with Nicole and Jessica to revise the content of the story board.|Story Board, Persona * 1,Journey Map * 1|
-|Jessica|4|Design questionnaire then make discussion with  Gina and Nicole. Statistics and analysis of questionnaires ,then completed the research section|Research, Persona * 1, Journey Map * 1|
+|Jessica|4|Design questionnaire then make a discussion with  Gina and Nicole. Statistics and analysis of questionnaires then completed the research section.Worked on persona and journey map.|Research, Persona * 1, Journey Map * 1|
