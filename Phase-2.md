@@ -1,6 +1,6 @@
 ## Phase2
 
-##Meeting minutes
+## Meeting minutes
 ||First Meeting|Second Meeting|Third Meeting|
 |--|--|--|--|
 |Member|Nicole, Jessica, Tze-Ching|
