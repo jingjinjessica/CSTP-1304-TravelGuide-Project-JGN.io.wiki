@@ -10,3 +10,9 @@
 |Q2. What is our next task?|Design our hifi wireframing|Do prototyping|
 |Q3. What are we stuck on?|Finalizing lowfi wireframing|Doing wireflow diagrams|
 
+## Lo-fi Wireframing
+
+## Hi-fi Wireframing
+
+@@ Wireflow Diagrams
+
