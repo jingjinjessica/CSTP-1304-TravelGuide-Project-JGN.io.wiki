@@ -1,8 +1,8 @@
 ## Phase2
 
 ## Meeting minutes
-||First Meeting|Second Meeting|Third Meeting|
-|--|--|--|--|
+||First Meeting|Second Meeting|Third Meeting|Fourth Meeting|
+|--|--|--|--|--|
 |Member|Nicole, Jessica, Tze-Ching|Nicole, Jessica, Tze-Ching|Nicole, Jessica, Tze-Ching|Nicole, Jessica, Tze-Ching|
 |Date|May/18/2022|May/20/2022|May/25/2022|May/26/2022|
 |Time|02:14pm|4:30pm|
