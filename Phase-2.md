@@ -22,4 +22,7 @@
 
 Youtube video Link: [Video link](https://youtu.be/QpWPy618Ftk)
 
+## ProtoType Deployment
+
+Github Pages Link: [JGN Travel Guide](https://jingjinjessica.github.io/CSTP-1304-TravelGuide-Project-JGN.io/)
 
