@@ -15,7 +15,9 @@
 ![JGN_Home_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Home_Lofi.JPG)
 ![JGN_Map_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Map_Lofi.JPG)
 ![JGN_Souvenir_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG)
+
 ## Hi-fi Wireframing
+![JGN_Hifi_Wireframing](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Hifi%20Wireframing/Hifi-Wireframing.png)
 
 ## Wireflow Diagrams
 ![JGN_Information_Desktop_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Information-desktop%20view.png)
