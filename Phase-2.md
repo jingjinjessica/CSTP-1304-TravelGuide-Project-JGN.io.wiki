@@ -18,8 +18,8 @@
 ## Hi-fi Wireframing
 
 ## Wireflow Diagrams
-## Video
+## Interactive ProtoType Video
 
-Link: [link](https://youtu.be/QpWPy618Ftk)
+Youtube video Link: [Video link](https://youtu.be/QpWPy618Ftk)
 
 
