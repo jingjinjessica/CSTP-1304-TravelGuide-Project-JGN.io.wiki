@@ -23,7 +23,7 @@
 ![JGN_Information_Desktop_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Information-desktop%20view.png)
 ![JGN_Information_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Information-Mobile%20view.png)
 ![JGN_Souvenir_Shop_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Souvenir%20Shop-Mobile%20view.png)
-![JGN-Routes_Desktop_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/Wireflow/Scenario-Araon.png)
+![JGN-Routes_Desktop_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/f1b9477cf810c6d5f91c40cc0be84a93b2310a47/Wireflow/Wireflow%20Nearby%20Loction.JPG)
 ## Interactive ProtoType Video
 
 Youtube video Link: [Video link](https://youtu.be/QpWPy618Ftk)
