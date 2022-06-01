@@ -12,9 +12,9 @@
 
 
 ## Lo-fi Wireframing
-![JGN_Home_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Home_Lofi.JPG)
-![JGN_Map_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Map_Lofi.JPG)
-![JGN_Souvenir_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG)
+![JGN_Home_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Home_Lofi.JPG)
+![JGN_Map_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Map_Lofi.JPG)
+![JGN_Souvenir_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG)
 
 ## Hi-fi Wireframing
 ![JGN_Hifi_Wireframing](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Hifi%20Wireframing/Hifi-Wireframing.png)
