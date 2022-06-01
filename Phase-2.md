@@ -12,7 +12,9 @@
 
 
 ## Lo-fi Wireframing
-
+![JGN_Home_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Home_Lofi.JPG)
+![JGN_Map_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Map_Lofi.JPG)
+![JGN_Souvenir_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG)
 ## Hi-fi Wireframing
 
 ## Wireflow Diagrams
