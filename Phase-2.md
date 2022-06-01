@@ -18,6 +18,8 @@
 ## Hi-fi Wireframing
 
 ## Wireflow Diagrams
-## Viedo
+## Video
+
+Link: [link](https://youtu.be/QpWPy618Ftk)
 
 
