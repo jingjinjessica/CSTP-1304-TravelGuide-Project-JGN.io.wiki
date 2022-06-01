@@ -18,6 +18,9 @@
 ## Hi-fi Wireframing
 
 ## Wireflow Diagrams
+![JGN_Information_Desktop_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Information-desktop%20view.png)
+![JGN_Information_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Information-Mobile%20view.png)
+![JGN_Souvenir_Shop_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Souvenir%20Shop-Mobile%20view.png)
 ## Interactive ProtoType Video
 
 Youtube video Link: [Video link](https://youtu.be/QpWPy618Ftk)
