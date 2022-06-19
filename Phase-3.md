@@ -5,6 +5,10 @@ __Souvenir : Goal-Gradient Effect__
 
 Recommendation:
 
+__Map:__
+
+__History:__
+
 ## Tasks
 |Index|Task title|List of Actions|Script|
 |--|--|--|--|
