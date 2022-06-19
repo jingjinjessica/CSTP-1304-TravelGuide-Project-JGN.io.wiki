@@ -1,8 +1,8 @@
 ## Scenario Testing Raw Data
-__Usability Test Plan__
-### Scope
+### Usability Test Plan
+__Scope__
 
-__Test Script (Put it in our script?)__
+### Test Script (Put it in our script?)
 
 |Index|Task title|List of Actions|Script|
 |--|--|--|--|
@@ -15,12 +15,12 @@ __Test Script (Put it in our script?)__
 ## UX Testing Group Report
 
 ## UX LAWS
-__Souvenir : Goal-Gradient Effect__
+### Souvenir : Goal-Gradient Effect
 
 ![Souvenir section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/fb2cfe6411864e0da25fd591df08ea0c14759af5/Phase3_goalGradientGoal.JPG)
 
-Recommendation:
+__Recommendation:__
 
-__Map:__
+### Map:
 
-__History:__
+### History:
