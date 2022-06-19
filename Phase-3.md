@@ -12,7 +12,7 @@ __History:__
 ## Tasks
 |Index|Task title|List of Actions|Script|
 |--|--|--|--|
-|1|||
+|1|Order one or more item in souvenir shop|Go to the souvenir page, browse through souvenir catalog, Pick method of delivery when ordering the item, and order the item| Sharing my screen through zoom and follow the customer's instruction while we navigate the website for them
 |2|||
 |3|||
 
