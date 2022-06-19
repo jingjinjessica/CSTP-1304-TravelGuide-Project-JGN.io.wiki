@@ -1,8 +1,9 @@
 ## Scenario Testing Raw Data
 __Usability Test Plan__
+# Scope
 
-__Test Script__
-__Tasks__
+__Test Script (Put it in our script?)__
+
 |Index|Task title|List of Actions|Script|
 |--|--|--|--|
 |1|Order one or more items in souvenir shop|Go to the souvenir page, browse through souvenir catalog, Pick method of delivery when ordering the item, and order the item| Sharing my screen through zoom and follow the customer's instruction while we navigate the website for them
