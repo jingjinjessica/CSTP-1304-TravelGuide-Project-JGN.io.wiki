@@ -1,6 +1,6 @@
 ## Scenario Testing Raw Data
 ### Usability Test Plan
-__Scope__
+
 
 ### Test Script (Put it in our script?)
 
