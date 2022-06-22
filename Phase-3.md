@@ -4,6 +4,7 @@
 Link: [Usability Test Plan](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/3e79186ea08108feed553a23768ddbc82bb145a7/Group_Usability_Test_Plan.pdf)
 
 ### Test Script
+Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/ca1f695be94d53d378549c15086f93eb21117148/updated_testScript.pdf)
 
 ### Test Task (Put it in our script?)
 
