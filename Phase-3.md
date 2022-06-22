@@ -30,10 +30,10 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 
 ![Souvenir section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoal.jpeg)
 
-
-
 __Recommendation:__
-
+* Giving each souvenir items a brief description and the location of the souvenir
+* Have each souvenir items to have similar different pictures to attract the user to order them
+* By using the Goal-gradient effect law, by adding the payment system, it will motivate the user to finish the payment and get their successfull order notification 
 
 ### Map:
 
