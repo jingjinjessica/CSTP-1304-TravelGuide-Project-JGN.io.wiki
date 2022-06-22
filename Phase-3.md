@@ -1,7 +1,7 @@
 ## Scenario Testing Raw Data
 ### Usability Test Plan
 
-![Usability Test Plan](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Group_Usability_Test_Plan.pdf)
+![Usability Test Plan](Group_Usability_Test_Plan.pdf)
 
 ### Test Script
 
