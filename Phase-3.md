@@ -37,20 +37,16 @@ __Recommendation:__
 
 ### Map:
 
-### History of informations : Aesthetic-Usability Effect
-The first thing that attracts people's attention when reading a web page is the aesthetically pleasing design. As well as in this scenario, the layout of the images is the main thing that attracts the user's eyes to guide them to read the content and choose different pictures. The use of aesthetics is a great visual aid, and people's satisfaction with visuals will always be the highest priority.
+### History information : Aesthetic-Usability Effect
+The first thing that attracts people's attention when reading a web page is the beautiful design. As well as in this scenario, the layout of the images is the main thing that attracts the user's eyes to guide them to read the content and choose different pictures. The use of aesthetics is a great visual aid, and people's satisfaction with visuals will always be the highest priority.
 
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoa2.jpg)
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoal3.jpg)
 
 __Recommendation:__
 __Recommendation:__
-* Add the name of places based on aesthetically pleasing design to attract users to choose the pictures
-* Add a function based on the aesthetically pleasing design so that users can change the pictures
-* Shorten the text content and click on the picture to enlarge based on the aesthetically pleasing design.
-### Reference
-![UX LAW: Aesthetic-Usability Effect](https://lawsofux.com/aesthetic-usability-effect/)
-
-
+* Add the name of places based on beautiful design to attract users to choose the pictures
+* Add a function based on a more attractive method so that users can change the pictures
+* Shorten the text content and click on the picture to enlarge based on the visual impact.
 
 
