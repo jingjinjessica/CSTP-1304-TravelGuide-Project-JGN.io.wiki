@@ -24,6 +24,11 @@
 
 ![Souvenir section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/fb2cfe6411864e0da25fd591df08ea0c14759af5/Phase3_goalGradientGoal.JPG)
 
+### History of information : Aesthetic-Usability Effect
+
+![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3_goalGradientGoa2.jpg)
+![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3_goalGradientGoal3.jpg)
+
 __Recommendation:__
 
 ### Map:
