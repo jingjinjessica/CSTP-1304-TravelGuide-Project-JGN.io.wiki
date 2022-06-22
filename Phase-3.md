@@ -31,6 +31,7 @@ __Recommendation:__
 ### Map:
 
 ### History of information : Aesthetic-Usability Effect
+The first thing that attracts people's attention when reading a web page is the aesthetically pleasing design. As well as in this scenario, the layout of the images is the main thing that attracts the user's eyes to guide them to read the content and choose different pictures. The use of aesthetics is a great visual aid, and people's satisfaction with visuals will always be the highest priority.
 
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3_goalGradientGoa2.jpg)
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3_goalGradientGoal3.jpg)
