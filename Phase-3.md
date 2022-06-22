@@ -12,7 +12,7 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 |--|--|--|--|
 |1|Order one or more items in souvenir shop|Go to the souvenir page, browse through souvenir catalog, Pick method of delivery when ordering the item, and order the item| Sharing my screen through zoom and follow the customer's instruction while we navigate the website for them
 |2|||
-|3|||
+|3|Find or search the history information about the city to get more detail before planning to travel |Go to the home page, use the search bar or click the pictures to find and get information|Give the scenario task and let the user share their screen on zoom meeting. We follow their activity on the website.|
 
 ### Transcript
 
