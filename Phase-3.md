@@ -27,7 +27,8 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 
 ## UX LAWS
 ### Souvenir : Goal-Gradient Effect
-
+This UX law can be applied to the souvenir scenario in different ways such as getting any item information to the payment system. By using the law, this can motivate users in getting the item that they want.
+ 
 ![Souvenir section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoal.jpeg)
 
 __Recommendation:__
