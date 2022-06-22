@@ -27,7 +27,7 @@ Link: [Usability Test Plan](https://github.com/jingjinjessica/CSTP-1304-TravelGu
 ## UX LAWS
 ### Souvenir : Goal-Gradient Effect
 
-![Souvenir section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/fb2cfe6411864e0da25fd591df08ea0c14759af5/Phase3_goalGradientGoal.JPG)
+![Souvenir section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoal.jpeg)
 
 
 
@@ -36,11 +36,11 @@ __Recommendation:__
 
 ### Map:
 
-### History of information : Aesthetic-Usability Effect
+### History of informations : Aesthetic-Usability Effect
 The first thing that attracts people's attention when reading a web page is the aesthetically pleasing design. As well as in this scenario, the layout of the images is the main thing that attracts the user's eyes to guide them to read the content and choose different pictures. The use of aesthetics is a great visual aid, and people's satisfaction with visuals will always be the highest priority.
 
-![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3_goalGradientGoa2.jpg)
-![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3_goalGradientGoal3.jpg)
+![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoa2.jpg)
+![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoal3.jpg)
 
 __Recommendation:__
 * Add the name of places to attract users to choose the pictures
