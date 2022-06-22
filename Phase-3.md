@@ -6,7 +6,7 @@ Link: [Usability Test Plan](https://github.com/jingjinjessica/CSTP-1304-TravelGu
 ### Test Script
 Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/ca1f695be94d53d378549c15086f93eb21117148/updated_testScript.pdf)
 
-### Test Task (Put it in our script?)
+### Test Task
 
 |Index|Task title|List of Actions|Script|
 |--|--|--|--|
