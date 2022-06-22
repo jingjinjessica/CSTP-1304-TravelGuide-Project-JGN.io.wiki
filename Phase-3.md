@@ -37,3 +37,5 @@ The first thing that attracts people's attention when reading a web page is the 
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3_goalGradientGoal3.jpg)
 
 __Recommendation:__
+
+
