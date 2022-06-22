@@ -12,6 +12,10 @@
 
 ### Test Script
 
+### Transcript
+
+### Video Recordings
+
 ## UX Testing Scenario Report
 
 ## UX Testing Group Report
