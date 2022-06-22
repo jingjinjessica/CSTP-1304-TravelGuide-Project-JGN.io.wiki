@@ -1,6 +1,7 @@
 ## Scenario Testing Raw Data
 ### Usability Test Plan
 
+### Test Script
 
 ### Test Task (Put it in our script?)
 
@@ -9,8 +10,6 @@
 |1|Order one or more items in souvenir shop|Go to the souvenir page, browse through souvenir catalog, Pick method of delivery when ordering the item, and order the item| Sharing my screen through zoom and follow the customer's instruction while we navigate the website for them
 |2|||
 |3|||
-
-### Test Script
 
 ### Transcript
 
