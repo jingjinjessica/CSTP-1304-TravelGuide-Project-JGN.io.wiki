@@ -14,6 +14,9 @@
 ### Transcript
 
 ### Video Recordings
+    * Scenario for Souvenir : https://youtu.be/MEhD7eVWs2k
+    * Scenario for Map:       https://youtu.be/OQgqsLfUtNQ
+    * Scenario for History:    https://youtu.be/OAdCUWDE-Hs
 
 ## UX Testing Scenario Report
 
