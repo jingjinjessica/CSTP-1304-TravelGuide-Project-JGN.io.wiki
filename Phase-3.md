@@ -1,6 +1,6 @@
 ## Scenario Testing Raw Data
 ### Usability Test Plan
-
+* hello
 ### Test Script
 
 ### Test Task (Put it in our script?)
@@ -28,6 +28,7 @@
 
 __Recommendation:__
 
+
 ### Map:
 
 ### History of information : Aesthetic-Usability Effect
@@ -37,5 +38,11 @@ The first thing that attracts people's attention when reading a web page is the 
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3_goalGradientGoal3.jpg)
 
 __Recommendation:__
+* Add the name of places to attract users to choose the pictures
+* Add a function that users can change the pictures
+* Shorten the text content and click on the picture to enlarge
+
+
+
 
 
