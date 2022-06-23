@@ -42,7 +42,13 @@ __Recommendation:__
 * Have each souvenir items to have similar different pictures to attract the user to order them
 * By using the Goal-gradient effect law, by adding the payment system, it will motivate the user to finish the payment and get their successfull order notification 
 
-### Map:
+### Map:　Jakob's Law
+We can use this UX Law to add more methods to the existing mental model or the design that the user is familiar with to achieve the purpose of reducing the user's sense of alienation and improving the sense of use.
+
+__Recommendation:__
+* Adding the recommended option for public transit routes at the top of the map makes our map more practical and similar to other maps we are familiar with. This not only improves the user experience but also reduces the time it takes users to adapt to the new map.
+*　In the content bar on the left side of the map, having recommended shops and attractions grouped by category makes it easier for users to find the business they want, just like selecting by category on a shopping site.
+* 　At the same time, the store name, address, and photo are displayed in a form that is more familiar to users. This prevents users from getting confused by content columns that are just pictures.
 
 ### History information : Aesthetic-Usability Effect
 The first thing that attracts people's attention when reading a web page is the beautiful design. As well as in this scenario, the layout of the images is the main thing that attracts the user's eyes to guide them to read the content and choose different pictures. The use of aesthetics is a great visual aid, and people's satisfaction with visuals will always be the highest priority.
@@ -50,7 +56,6 @@ The first thing that attracts people's attention when reading a web page is the 
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoa2.jpg)
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoal3.jpg)
 
-__Recommendation:__
 __Recommendation:__
 * Add the name of places based on beautiful design to attract users to choose the pictures
 * Add a function based on a more attractive method so that users can change the pictures
