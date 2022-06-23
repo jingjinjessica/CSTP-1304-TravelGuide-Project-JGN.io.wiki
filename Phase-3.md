@@ -11,7 +11,7 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 |Index|Task title|List of Actions|Script|
 |--|--|--|--|
 |1|Order one or more items in souvenir shop|Go to the souvenir page, browse through souvenir catalog, Pick method of delivery when ordering the item, and order the item| Give the user the website link through zoom chat and give them a scenario task. The user will have to share their screen while we observe their screen and ask some questions along the way.
-|2|Get recommendations for nearby stores and attractions by searching for locations in the map||
+|2|Get recommendations for nearby stores and attractions by searching for locations in the map|Go to the map page, input any location's name in search box to find the nearby merchants then can get route and shop's review.|
 |3|Search the history information detail about a city |Go to the home page, use the search bar or click the pictures to find and get information|Give the scenario task and let the user share their screen on zoom meeting. We observe their activity on the website.|
 
 ### Transcript
