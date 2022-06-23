@@ -44,7 +44,7 @@ __Recommendation:__
 
 ### Map:　Jakob's Law
 We can use this UX Law to add more methods to the existing mental model or the design that the user is familiar with to achieve the purpose of reducing the user's sense of alienation and improving the sense of use.
-
+![Map section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/809495833876c18e6868078041bf0fdd1e1f3c75/Phase3/UX_LAW_image/Phase3_Jakob's_Law.jpg)
 __Recommendation:__
 * Adding the recommended option for public transit routes at the top of the map makes our map more practical and similar to other maps we are familiar with. This not only improves the user experience but also reduces the time it takes users to adapt to the new map.
 *　In the content bar on the left side of the map, having recommended shops and attractions grouped by category makes it easier for users to find the business they want, just like selecting by category on a shopping site.
