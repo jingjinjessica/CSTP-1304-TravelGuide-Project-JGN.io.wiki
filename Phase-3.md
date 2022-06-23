@@ -15,7 +15,7 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 |3|Search the history information detail about a city |Go to the home page, use the search bar or click the pictures to find and get information|Give the scenario task and let the user share their screen on zoom meeting. We observe their activity on the website.|
 
 ### Transcript
-* Scenario for Souvenir :[]()
+* Scenario for Souvenir :[Souvenir Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/d56877c526e81155e6dfeca5f21960bc1ca6f19e/JGN_Souvenir_Transcript.pdf)
 * Scenario for Map:[]()
 * Scenario for History:[]()
 
