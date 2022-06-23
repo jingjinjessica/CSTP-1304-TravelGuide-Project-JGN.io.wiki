@@ -25,6 +25,8 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 * Scenario for History:    https://youtu.be/OAdCUWDE-Hs
 
 ## UX Testing Scenario Report
+dont forget to include cover page 
+
 
 ## UX Testing Group Report
 Link : [UX Group Report](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/e6c9b63b17d88c6602261ca68384da827e60527d/UX%20Testing%20Group%20Project.pdf)
