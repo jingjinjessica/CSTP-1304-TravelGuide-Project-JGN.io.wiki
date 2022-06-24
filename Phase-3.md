@@ -16,7 +16,7 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 
 ### Transcript
 * Scenario for Souvenir : [Souvenir Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/d56877c526e81155e6dfeca5f21960bc1ca6f19e/JGN_Souvenir_Transcript.pdf)
-* Scenario for Map : []()
+* Scenario for Map : [Map Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/2ed80b80297fe4b0dafa5a9faffa6ae953f357e5/JGN-Map-Interview-Transcript.pdf)
 * Scenario for History : [History Information Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/JGN-History-Interview-Transcript.pdf)
 
 ### Video Recordings
