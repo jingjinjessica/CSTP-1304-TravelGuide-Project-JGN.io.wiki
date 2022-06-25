@@ -26,7 +26,7 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 
 ## UX Testing Scenario Report
 
-<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_Testing_Scenario_Report_image/UX_Testing_Scenario_Report_Cover_Page.jpg" alt="UX Testing Scenario Report-Cover page" width="250" height="250">
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_Testing_Scenario_Report_image/UX_Testing_Scenario_Report_Cover_Page.jpg" alt="UX Testing Scenario Report-Cover page" width="500" height="600">
 
 
 
