@@ -49,7 +49,6 @@ In conclusion, the souvenir page will need a lot of improvements in terms of bot
 
 
 References:
-***
 1. T. Milin, personal communication, June 21, 2022
 2. Celina, personal communication, June 21, 2022
 3. G. Rosary, personal communication, June 21, 2022
