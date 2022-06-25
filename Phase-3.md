@@ -28,7 +28,7 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 
 <img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_Testing_Scenario_Report_image/UX_Testing_Scenario_Report_Cover_Page.jpg" alt="UX Testing Scenario Report-Cover page" width="600" height="800">
 
-## UX Testing Scenario Report : Souvenir
+### UX Testing Scenario Report : Souvenir
 Earlier before starting the user usability test, the scenario page itself was made to be easy to use and understand. By making everything simple and minimalistic, we are sure that the users would take immediate liking for the scenario’s page.  
 
 However, after observing how users were using the scenario’s page, I started to realize that making it too simple can cause some confusion for some users, such as when the user was browsing through the items, they didn’t notice the search bar at all and was confused on what to input in the search box.
@@ -43,8 +43,12 @@ After finishing the session and collecting all the user’s feedback for the sou
 
 In conclusion, the souvenir page will need a lot of improvements in terms of both functionality and visuals. By using the suggestions provided by the users, the souvenir page will no doubt attract all users to use the souvenir page.
 
+### UX Testing Scenario Report : Map
 
-### References:
+### UX Testing Scenario Report : History Information
+
+
+#### References:
 1. T. Milin, personal communication, June 21, 2022
 2. Celina, personal communication, June 21, 2022
 3. G. Rosary, personal communication, June 21, 2022
