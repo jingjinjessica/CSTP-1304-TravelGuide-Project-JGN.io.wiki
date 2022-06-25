@@ -42,7 +42,7 @@ __Recommendation:__
 * Have each souvenir items to have similar different pictures to attract the user to order them
 * By using the Goal-gradient effect law, by adding the payment system, it will motivate the user to finish the payment and get their successfull order notification 
 
-### Map:　Jakob's Law By Jessica
+### Map : Jakob's Law By Jessica
 We can use this UX Law to add more methods to the existing mental model or the design that the user is familiar with to achieve the purpose of reducing the user's sense of alienation and improving the sense of use.
 ![Map section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/809495833876c18e6868078041bf0fdd1e1f3c75/Phase3/UX_LAW_image/Phase3_Jakob's_Law.jpg)
 __Recommendation:__
