@@ -28,6 +28,29 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 
 <img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_Testing_Scenario_Report_image/UX_Testing_Scenario_Report_Cover_Page.jpg" alt="UX Testing Scenario Report-Cover page" width="600" height="800">
 
+## UX Testing Scenario Report (Souvenir)
+***
+Earlier before starting the user usability test, the scenario page itself was made to be easy to use and understand. By making everything simple and minimalistic, we are sure that the users would take immediate liking for the scenario’s page.  
+
+However, after observing how users were using the scenario’s page, I started to realize that making it too simple can cause some confusion for some users, such as when the user was browsing through the items, they didn’t notice the search bar at all and was confused on what to input in the search box.
+
+For this task activity, we gave the users a short scenario where they want to order one or more items to bring in as a souvenir as they are going to travel back to their home country. All users were able to complete the task pretty quickly but there are some pointers that they provided us during the session:
+
+* First user: Celina, told us that she would want to see the price information on each item. 
+* Second user: Tome, hoped for the visuals to be bigger and have more color to differentiate each city item to make the item pop out more. Apart from the design, he would also like it if the page can display its store location would also help lessen the time in finding the item availability.
+* Third user: Ciella, shared a similar opinion with Celina (first user) in regards to price information and suggested to us to add more variation of similar images when clicking an item. She also added that she wanted to know the delivery time for the souvenir 
+
+After finishing the session and collecting all the user’s feedback for the souvenir scenario, I asked them how difficult the scenario was, and all users informed me that it was quite easy to navigate and browse through the items. It also seemed that all of them liked the idea of using the search bar to find souvenirs based on the name of the city but due to a limited amount of souvenir items, there’s not much for the users to search for the souvenirs they wanted. 
+
+In conclusion, the souvenir page will need a lot of improvements in terms of both functionality and visuals. By using the suggestions provided by the users, the souvenir page will no doubt attract all users to use the souvenir page.
+
+
+## References:
+***
+T. Milin, personal communication, June 21, 2022
+Celina, personal communication, June 21, 2022
+G. Rosary, personal communication, June 21, 2022
+
 
 
 ## UX Testing Group Report
