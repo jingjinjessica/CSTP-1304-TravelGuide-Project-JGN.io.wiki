@@ -32,7 +32,7 @@ dont forget to include cover page
 Link : [UX Group Report](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/e6c9b63b17d88c6602261ca68384da827e60527d/UX%20Testing%20Group%20Project.pdf)
 
 ## UX LAWS
-### Souvenir : Goal-Gradient Effect
+### Souvenir : Goal-Gradient Effect By Nicole
 This UX law can be applied to the souvenir scenario in different ways such as getting any item information to the payment system. By using the law, this can motivate users in getting the item that they want.
  
 ![Souvenir section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoal.jpeg)
@@ -42,7 +42,7 @@ __Recommendation:__
 * Have each souvenir items to have similar different pictures to attract the user to order them
 * By using the Goal-gradient effect law, by adding the payment system, it will motivate the user to finish the payment and get their successfull order notification 
 
-### Map:　Jakob's Law
+### Map:　Jakob's Law By Jessica
 We can use this UX Law to add more methods to the existing mental model or the design that the user is familiar with to achieve the purpose of reducing the user's sense of alienation and improving the sense of use.
 ![Map section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/809495833876c18e6868078041bf0fdd1e1f3c75/Phase3/UX_LAW_image/Phase3_Jakob's_Law.jpg)
 __Recommendation:__
@@ -50,7 +50,7 @@ __Recommendation:__
 *　In the content bar on the left side of the map, having recommended shops and attractions grouped by category makes it easier for users to find the business they want, just like selecting by category on a shopping site.
 * 　At the same time, the store name, address, and photo are displayed in a form that is more familiar to users. This prevents users from getting confused by content columns that are just pictures.
 
-### History information : Aesthetic-Usability Effect
+### History information : Aesthetic-Usability Effect By Tze-Ching Sun (Gina)
 The first thing that attracts people's attention when reading a web page is the beautiful design. As well as in this scenario, the layout of the images is the main thing that attracts the user's eyes to guide them to read the content and choose different pictures. The use of aesthetics is a great visual aid, and people's satisfaction with visuals will always be the highest priority.
 
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoa2.jpg)
