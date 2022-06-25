@@ -25,6 +25,16 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 * Scenario for History:    https://youtu.be/OAdCUWDE-Hs
 
 ## UX Testing Scenario Report
+
+| __JGN Travel Guide Website__|
+|:---:|
+|Clarissa Nicole Taswin, Jung Jin, Tze-Ching Sun|
+|Department of Computer System Techology, Vancouver Community College|
+|CSTP 1304 : User Interface Design|
+|Rahim Virani|
+|June 29, 2022|
+
+
 dont forget to include cover page 
 
 
