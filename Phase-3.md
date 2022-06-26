@@ -35,9 +35,9 @@ However, after observing how users were using the scenario’s page, I started t
 
 For this task activity, we gave the users a short scenario where they want to order one or more items to bring in as a souvenir as they are going to travel back to their home country. All users were able to complete the task pretty quickly but there are some pointers that they provided us during the session:
 
-* First user: Celina, told us that she would want to see the price information on each item. 
-* Second user: Tome, hoped for the visuals to be bigger and have more color to differentiate each city item to make the item pop out more. Apart from the design, he would also like it if the page can display its store location would also help lessen the time in finding the item availability.
-* Third user: Ciella, shared a similar opinion with Celina (first user) in regards to price information and suggested to us to add more variation of similar images when clicking an item. She also added that she wanted to know the delivery time for the souvenir 
+* First user: Celina (2022), told us that she would want to see the price information on each item. 
+* Second user: Tome (2022), hoped for the visuals to be bigger and have more color to differentiate each city item to make the item pop out more. Apart from the design, he would also like it if the page can display its store location would also help lessen the time in finding the item availability.
+* Third user: Ciella (2022), shared a similar opinion with Celina (2022) in regards to price information and suggested to us to add more variation of similar images when clicking an item. She also added that she wanted to know the delivery time for the souvenir 
 
 After finishing the session and collecting all the user’s feedback for the souvenir scenario, I asked them how difficult the scenario was, and all users informed me that it was quite easy to navigate and browse through the items. It also seemed that all of them liked the idea of using the search bar to find souvenirs based on the name of the city but due to a limited amount of souvenir items, there’s not much for the users to search for the souvenirs they wanted. 
 
