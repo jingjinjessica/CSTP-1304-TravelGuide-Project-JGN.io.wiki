@@ -73,6 +73,33 @@ __References:__
 ## UX Testing Group Report
 Link : [UX Group Report](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/e6c9b63b17d88c6602261ca68384da827e60527d/UX%20Testing%20Group%20Project.pdf)
 
+## Scenario Testing Raw Data
+### Usability Test Plan
+
+Link: [Usability Test Plan](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/3e79186ea08108feed553a23768ddbc82bb145a7/Group_Usability_Test_Plan.pdf)
+
+### Test Script
+Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/ca1f695be94d53d378549c15086f93eb21117148/updated_testScript.pdf)
+
+### Test Task
+
+|Index|Task title|List of Actions|Script|
+|--|--|--|--|
+|1|Order one or more items in souvenir shop|Go to the souvenir page, browse through souvenir catalog, Pick method of delivery when ordering the item, and order the item| Give the user the website link through zoom chat and give them a scenario task. The user will have to share their screen while we observe their screen and ask some questions along the way.
+|2|Get recommendations for nearby stores and attractions by searching for locations in the map|Go to the map page, input any location's name in search box to find the nearby merchants then can get route and shop's review.|Give the user brief scenario task and ask them to share the screen. Then we observe their activities and asking questions to get more feedback. We  also need to  answer their questions and take notes.|
+|3|Search the history information detail about a city |Go to the home page, use the search bar or click the pictures to find and get information|Give the scenario task and let the user share their screen on zoom meeting. We observe their activity on the website.|
+
+### Transcript
+* Scenario for Souvenir : [Souvenir Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/d56877c526e81155e6dfeca5f21960bc1ca6f19e/JGN_Souvenir_Transcript.pdf)
+* Scenario for Map : [Map Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/2ed80b80297fe4b0dafa5a9faffa6ae953f357e5/JGN-Map-Interview-Transcript.pdf)
+* Scenario for History : [History Information Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/JGN-History-Interview-Transcript.pdf)
+
+### Video Recordings
+* Scenario for Souvenir : https://youtu.be/MEhD7eVWs2k
+* Scenario for Map:       https://youtu.be/OQgqsLfUtNQ
+* Scenario for History:    https://youtu.be/OAdCUWDE-Hs
+
+
 ## UX LAWS
 ### Souvenir : Goal-Gradient Effect By Nicole
 This UX law can be applied to the souvenir scenario in different ways such as getting any item information to the payment system. By using the law, this can motivate users in getting the item that they want.
