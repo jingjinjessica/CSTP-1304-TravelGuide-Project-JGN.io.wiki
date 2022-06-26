@@ -1,35 +1,9 @@
-## Scenario Testing Raw Data
-### Usability Test Plan
-
-Link: [Usability Test Plan](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/3e79186ea08108feed553a23768ddbc82bb145a7/Group_Usability_Test_Plan.pdf)
-
-### Test Script
-Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/ca1f695be94d53d378549c15086f93eb21117148/updated_testScript.pdf)
-
-### Test Task
-
-|Index|Task title|List of Actions|Script|
-|--|--|--|--|
-|1|Order one or more items in souvenir shop|Go to the souvenir page, browse through souvenir catalog, Pick method of delivery when ordering the item, and order the item| Give the user the website link through zoom chat and give them a scenario task. The user will have to share their screen while we observe their screen and ask some questions along the way.
-|2|Get recommendations for nearby stores and attractions by searching for locations in the map|Go to the map page, input any location's name in search box to find the nearby merchants then can get route and shop's review.|Give the user brief scenario task and ask them to share the screen. Then we observe their activities and asking questions to get more feedback. We  also need to  answer their questions and take notes.|
-|3|Search the history information detail about a city |Go to the home page, use the search bar or click the pictures to find and get information|Give the scenario task and let the user share their screen on zoom meeting. We observe their activity on the website.|
-
-### Transcript
-* Scenario for Souvenir : [Souvenir Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/d56877c526e81155e6dfeca5f21960bc1ca6f19e/JGN_Souvenir_Transcript.pdf)
-* Scenario for Map : [Map Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/2ed80b80297fe4b0dafa5a9faffa6ae953f357e5/JGN-Map-Interview-Transcript.pdf)
-* Scenario for History : [History Information Transcript](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/JGN-History-Interview-Transcript.pdf)
-
-### Video Recordings
-* Scenario for Souvenir : https://youtu.be/MEhD7eVWs2k
-* Scenario for Map:       https://youtu.be/OQgqsLfUtNQ
-* Scenario for History:    https://youtu.be/OAdCUWDE-Hs
-
 ## UX Testing Scenario Report
 
 <img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_Testing_Scenario_Report_image/UX_Testing_Scenario_Report_Cover_Page.jpg" alt="UX Testing Scenario Report-Cover page" width="900" height="1050">
 
-### UX Testing Scenario Report : Souvenir
-Earlier before starting the user usability test, the scenario page itself was made to be easy to use and understand. By making everything simple and minimalistic, we are sure that the users would take immediate liking for the scenario’s page.  
+### UX Testing Scenario Report: Souvenir
+Earlier before starting the user usability test, the scenario page itself was made to be easy to use and understand. By making everything simple and minimalistic, we are sure that the users would take an immediate liking to the scenario’s page.  
 
 However, after observing how users were using the scenario’s page, I started to realize that making it too simple can cause some confusion for some users, such as when the user was browsing through the items, they didn’t notice the search bar at all and was confused on what to input in the search box.
 
@@ -37,9 +11,9 @@ For this task activity, we gave the users a short scenario where they want to or
 
 * First user: Celina (2022), told us that she would want to see the price information on each item. 
 * Second user: Tome (2022), hoped for the visuals to be bigger and have more color to differentiate each city item to make the item pop out more. Apart from the design, he would also like it if the page can display its store location would also help lessen the time in finding the item availability.
-* Third user: Ciella (2022), shared a similar opinion with Celina (2022) in regards to price information and suggested to us to add more variation of similar images when clicking an item. She also added that she wanted to know the delivery time for the souvenir 
+* Third user: Ciella (2022), shared a similar opinion with Celina (2022) in regards to price information and suggested to us to add more variations of similar images when clicking an item. She also added that she wanted to know the delivery time for the souvenir 
 
-After finishing the session and collecting all the user’s feedback for the souvenir scenario, I asked them how difficult the scenario was, and all users informed me that it was quite easy to navigate and browse through the items. It also seemed that all of them liked the idea of using the search bar to find souvenirs based on the name of the city but due to a limited amount of souvenir items, there’s not much for the users to search for the souvenirs they wanted. 
+After finishing the session and collecting all the user’s feedback for the souvenir scenario, I asked them how difficult the scenario was, and all users informed me that it was quite easy to navigate and browse through the items. It also seemed that all of them liked the idea of using the search bar to find souvenirs based on the name of the city but due to a limited amount of souvenir items, there’s not much for the users to search for souvenirs they wanted. 
 
 In conclusion, the souvenir page will need a lot of improvements in terms of both functionality and visuals. By using the suggestions provided by the users, the souvenir page will no doubt attract all users to use the souvenir page.
 
@@ -85,8 +59,8 @@ Link: [Test Script](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Proj
 
 |Index|Task title|List of Actions|Script|
 |--|--|--|--|
-|1|Order one or more items in souvenir shop|Go to the souvenir page, browse through souvenir catalog, Pick method of delivery when ordering the item, and order the item| Give the user the website link through zoom chat and give them a scenario task. The user will have to share their screen while we observe their screen and ask some questions along the way.
-|2|Get recommendations for nearby stores and attractions by searching for locations in the map|Go to the map page, input any location's name in search box to find the nearby merchants then can get route and shop's review.|Give the user brief scenario task and ask them to share the screen. Then we observe their activities and asking questions to get more feedback. We  also need to  answer their questions and take notes.|
+|1|Order one or more items in the souvenir shop|Go to the souvenir page, browse through the souvenir catalog, pick the method of delivery when ordering the item, and order the item| Give the user the website link through zoom chat and give them a scenario task. The user will have to share their screen while we observe their screen and ask some questions along the way.
+|2|Get recommendations for nearby stores and attractions by searching for locations on the map|Go to the map page, input any location's name in the search box to find the nearby merchants then can get route and shop's review.|Give the user brief scenario task and ask them to share the screen. Then we observe their activities and ask questions to get more feedback. We also need to answer their questions and take notes.|
 |3|Search the history information detail about a city |Go to the home page, use the search bar or click the pictures to find and get information|Give the scenario task and let the user share their screen on zoom meeting. We observe their activity on the website.|
 
 ### Transcript
@@ -119,7 +93,7 @@ __Recommendation:__
 * In the content bar on the left side of the map, having recommended shops and attractions grouped by category makes it easier for users to find the business they want, just like selecting by category on a shopping site.
 * At the same time, the store name, address, and photo are displayed in a form that is more familiar to users. This prevents users from getting confused by content columns that are just pictures.
 
-### History information : Aesthetic-Usability Effect By Tze-Ching Sun (Gina)
+### History information: Aesthetic-Usability Effect By Tze-Ching Sun (Gina)
 The first thing that attracts people's attention when reading a web page is the beautiful design. As well as in this scenario, the layout of the images is the main thing that attracts the user's eyes to guide them to read the content and choose different pictures. The use of aesthetics is a great visual aid, and people's satisfaction with visuals will always be the highest priority.
 
 ![History of information section img](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_LAW_image/Phase3_goalGradientGoa2.jpg)
