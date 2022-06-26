@@ -46,6 +46,23 @@ In conclusion, the souvenir page will need a lot of improvements in terms of bot
 ### UX Testing Scenario Report : Map
 
 ### UX Testing Scenario Report : History Information
+Before starting the usability test, I was confident that the history information page layout to be easy to use and understand. In line with our philosophy of making it uncomplicated for users to use, we believed that users would enjoy this scenario. 
+
+However, after observing how users operate the page, I found and realized that creating the page not difficult would be made some of users confusing and frustrating. For example, they did not even notice that the images on the page were usable and were confused by what they needed to type in the search box when browsing and reading the content.
+
+For the task activity, we gave the users a short scenario that they want to get more history information or others before planning their travel.
+
+All users were able to do them properly, but the following things were pointed out:
+* In introduction page, user preferred to add the description below images. (Celina, 2022)
+* User wanted the page can add more detail or function such as booking ticket, map, and dollar exchange. (Celina, 2022)
+* The picture did not have title in home page, it made user mentioned he need to guess where this place is. ¬(T. Milin, 2022)
+* The user want to know the current information of city or place. ¬(T. Milin, 2022)
+* The user said there is not have recommended place in introduction page. (Ciella, 2022)
+* Ability to have more pictures to browse, like the photo album function with the next option. (Ciella, 2022)
+* Ability to have search bar in introduction page. (Ciella, 2022)
+
+After user completing all tasks and collecting three users' feedback for a scenario of history information, I asked how the rate for this scenario was easy or hard, and all users advised me that the task was uncomplicated to browse and search. It also seemed that they know how to use the search bar to find the information based on the name of the city. Nevertheless, the user thought we could add more information and pictures to make the page more attractive and useful.
+
 
 
 References:
