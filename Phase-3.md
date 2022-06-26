@@ -56,14 +56,14 @@ All users were able to do them properly, but the following things were pointed o
 * In introduction page, user preferred to add the description below images. (Celina, 2022)
 * User wanted the page can add more detail or function such as booking ticket, map, and dollar exchange. (Celina, 2022)
 * The picture did not have title in home page, it made user mentioned he need to guess where this place is. ¬(T. Milin, 2022)
-* The user want to know the current information of city or place. ¬(T. Milin, 2022)
+* The user wanted to know the current information of city or place. ¬(T. Milin, 2022)
 * The user said there is not have recommended place in introduction page. (Ciella, 2022)
 * Ability to have more pictures to browse, like the photo album function with the next option. (Ciella, 2022)
 * Ability to have search bar in introduction page. (Ciella, 2022)
 
-After user completing all tasks and collecting three users' feedback for a scenario of history information, I asked how the rate for this scenario was easy or hard, and all users advised me that the task was uncomplicated to browse and search. It also seemed that they know how to use the search bar to find the information based on the name of the city. Nevertheless, the user thought we could add more information and pictures to make the page more attractive and useful.
+When user completing all tasks and collecting three users' feedback for a scenario of history information, I asked how the rate for this scenario was easy or hard, and all users advised me that the task was uncomplicated to browse and search. It also seemed that they know how to use the search bar to find the information based on the name of the city. Nevertheless, the user thought we could add more information and pictures to make the page more attractive and useful.
 
-
+Even though I believed that the website was good, it still has many things that need to be improved on our page. The most important ones are information of data (picture), to let the user know the detail of the different cities, display error messages, and should be designed with more functionalities let the user browse the page. Some of the issues that could be addressed as soon as possible to make the experience of your users even greater.
 
 __References:__
 1. T. Milin, personal communication, June 21, 2022
