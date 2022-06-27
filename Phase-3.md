@@ -3,32 +3,57 @@
 <img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Phase3/UX_Testing_Scenario_Report_image/UX_Testing_Scenario_Report_Cover_Page.jpg" alt="UX Testing Scenario Report-Cover page" width="900" height="1050">
 
 ### UX Testing Scenario Report: Souvenir
-Earlier before starting the user usability test, the scenario page itself was made to be easy to use and understand. By making everything simple and minimalistic, we are sure that the users would take an immediate liking to the scenario’s page.  
+Earlier, before starting the user usability test, the scenario page itself was made to be easy to use and understand. By making everything simple and minimalistic, we are sure that the users would take an immediate liking to the scenario’s page.  
 
 However, after observing how users were using the scenario’s page, I started to realize that making it too simple can cause some confusion for some users, such as when the user was browsing through the items, they didn’t notice the search bar at all and was confused on what to input in the search box.
 
-For this task activity, we gave the users a short scenario where they want to order one or more items to bring in as a souvenir as they are going to travel back to their home country. All users were able to complete the task pretty quickly but there are some pointers that they provided us during the session:
+For this task activity, we gave the users a short scenario where they want to order one or more items to bring in as a souvenir as they are going to travel back to their home country. All users were able to complete the task pretty quickly, but there are some pointers that they provided us during the session:
 
 * First user: Celina (2022), told us that she would want to see the price information on each item. 
 * Second user: Tome (2022), hoped for the visuals to be bigger and have more color to differentiate each city item to make the item pop out more. Apart from the design, he would also like it if the page can display its store location would also help lessen the time in finding the item availability.
 * Third user: Ciella (2022), shared a similar opinion with Celina (2022) in regards to price information and suggested to us to add more variations of similar images when clicking an item. She also added that she wanted to know the delivery time for the souvenir 
 
-After finishing the session and collecting all the user’s feedback for the souvenir scenario, I asked them how difficult the scenario was, and all users informed me that it was quite easy to navigate and browse through the items. It also seemed that all of them liked the idea of using the search bar to find souvenirs based on the name of the city but due to a limited amount of souvenir items, there’s not much for the users to search for souvenirs they wanted. 
+After finishing the session and collecting all the user’s feedback for the souvenir scenario, I asked them how difficult the scenario was, and all users informed me that it was quite easy to navigate and browse through the items. It also seemed that all of them liked the idea of using the search bar to find souvenirs based on the name of the city, but due to a limited amount of souvenir items, there’s not much for the users to search for souvenirs they wanted. 
 
 In conclusion, the souvenir page will need a lot of improvements in terms of both functionality and visuals. By using the suggestions provided by the users, the souvenir page will no doubt attract all users to use the souvenir page.
 
-### UX Testing Scenario Report : Map
+### UX Testing Scenario Report: Map
+We originally planned for users to be able to search for recommendations for nearby stores on this scenario page. Several other capabilities, including the ability to zoom in and out of the map, current locations, satellite maps, etc., were also included. In such a complex scenario, we wanted the user to feel at ease. On such an extensive scenario page, we wanted the user to feel comfortable.
 
-### UX Testing Scenario Report : History Information
+However, after observing the user testing, I began to understand that even while users are interested in and find convenience in a complicated and detailed multi-functional website, their top priority is being able to access the functions they need fast. The vast majority of users demanded that the primary function buttons be placed in a noticeable and accessible location. All of the participants in our test agreed that the search bar on the page should be bigger and the live location button should be placed closer to the page's center.
+
+In this task activity, we presented the test participants with a brief scenario in which they desired to visit Beijing but had never been there before. They, therefore, sought advice on places to visit in Beijing, such as eateries, shopping centers, hotels, and tourist sites. Although all of the test participants were able to finish the work swiftly, they gave us some comments during the session.
+
+First User: Celina
+
+Celina first typed "restaurant" inside the search bar when she first used it. Our search mechanism was based on the name of the location since she wanted to learn more about the restaurant; as a result, it returned the incorrect search results. This gave us the idea to use more keywords in our search than just the address.
+
+Second, Celina proposed that we add a title to the left side of the content bar. She explained that she initially had no idea what the image on the left side of the content bar was for it until she clicked on it, at which point it became obvious that it was a store recommendation. She then reasoned that it would be a good idea to use a title to reduce this annoyance.
+
+Second User: Tome 
+
+Tome's suggestion on the left column is to add the number of recommendations of the same type of merchants to allow users to compare and choose instead of just one.
+
+Tome said he likes our route recommendation feature, but since we only have walking routes now, he would like to see us add more other routes such as public transportation routes.
+
+Third User: Ciella
+
+Ciella stated that she preferred to see brief details about the merchant in the suggestion area rather than simply a photo, such as a name, address, and business hours. But now, if she wants to access that information, she must click on each image, which is a somewhat time-consuming process. She also offered further recommendations for this functionality, like the ability to categorize merchants.
+
+All of the test users responded positively when I asked them how tough the map scenario was to use after the session was over and I had gathered their input on it. They all agreed, though, that the search bar and the live location button should be our main priorities.
+
+In conclusion, the functionality of the map scenario page is virtually complete, but there are still several details and page design flaws that we need to address. We were able to improve our page's usability based on the ideas made by our test users.
+
+### UX Testing Scenario Report: History Information
 Before starting the usability test, I was confident that the history information page layout to be easy to use and understand. In line with our philosophy of making it uncomplicated for users to use, we believed that users would enjoy this scenario. 
 
-However, after observing how users operate the page, I found and realized that creating the page not difficult would be made some of users confusing and frustrating. For example, they did not even notice that the images on the page were usable and were confused by what they needed to type in the search box when browsing and reading the content.
+However, after observing how users operate the page, I found and realized that creating the page is not difficult would be made some users confusing and frustrating. For example, they did not even notice that the images on the page were usable and were confused by what they needed to type in the search box when browsing and reading the content.
 
-For the task activity, we gave the users a short scenario that they want to get more history information or others before planning their travel.
+For the task activity, we gave the users a short scenario where they want to get more historical information or others before planning their travel.
 
 All users were able to do them properly, but the following things were pointed out:
-* In introduction page, user preferred to add the description below images. (Celina, 2022)
-* User wanted the page can add more detail or function such as booking ticket, map, and dollar exchange. (Celina, 2022)
+* In the introduction page, user preferred to add the description below images. (Celina, 2022)
+* Users wanted the page can add more detail or function such as booking tickets, maps, and dollar exchange. (Celina, 2022)
 * The picture did not have title in home page, it made user mentioned he need to guess where this place is. (T. Milin, 2022)
 * The user wanted to know the current information of city or place. ¬(T. Milin, 2022)
 * The user said there is not have recommended place in introduction page. (Ciella, 2022)
