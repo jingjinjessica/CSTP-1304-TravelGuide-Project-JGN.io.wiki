@@ -12,7 +12,9 @@
 
 
 ## Lo-fi Wireframing
+* Mobile view
 ![JGN_Lofi_Mobile](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/new-lofi.JPG)
+* Desktop view
 ![JGN_Lofi_Dekstop](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/5771cd78d38a033b5e653b487373ed64f802ee5e/LoFi_Wirefarming/lofi_Dekstop.JPG)
 
 ## Hi-fi Wireframing
