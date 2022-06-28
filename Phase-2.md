@@ -12,14 +12,17 @@
 
 
 ## Lo-fi Wireframing
-HomePage
-![JGN_Home_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Home_Lofi.JPG)
 
-Map
-![JGN_Map_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Map_Lofi.JPG)
+* HomePage
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Home_Lofi.JPG" alt="JGN_Home_Lofi" width="150" height="300"
 
-History Information
-![JGN_Souvenir_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG)
+* Map
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Map_Lofi.JPG" alt="JGN_Map_Lofi" width="150" height="300"
+
+* History Information
+
+* Souvenir
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG" alt="JGN_Souvenir_Lofi" width="150" height="300"
 
 ## Hi-fi Wireframing
 ![JGN_Hifi_Wireframing](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Hifi%20Wireframing/Hifi-Wireframing.png)
