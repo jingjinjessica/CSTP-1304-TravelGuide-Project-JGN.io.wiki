@@ -14,15 +14,15 @@
 ## Lo-fi Wireframing
 
 * HomePage
-<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Home_Lofi.JPG" alt="JGN_Home_Lofi" width="150" height="300"
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Home_Lofi.JPG" alt="JGN_Home_Lofi" width="150" height="300"/>
 
 * Map
-<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Map_Lofi.JPG" alt="JGN_Map_Lofi" width="150" height="300"
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Map_Lofi.JPG" alt="JGN_Map_Lofi" width="150" height="300"/>
 
 * History Information
 
 * Souvenir
-<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG" alt="JGN_Souvenir_Lofi" width="150" height="300"
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG" alt="JGN_Souvenir_Lofi" width="150" height="300"/>
 
 ## Hi-fi Wireframing
 ![JGN_Hifi_Wireframing](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Hifi%20Wireframing/Hifi-Wireframing.png)
