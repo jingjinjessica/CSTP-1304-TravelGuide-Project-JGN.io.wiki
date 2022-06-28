@@ -55,7 +55,7 @@ All users were able to do them properly, but the following things were pointed o
 * In the introduction page, user preferred to add the description below images. (Celina, 2022)
 * Users wanted the page can add more detail or function such as booking tickets, maps, and dollar exchange. (Celina, 2022)
 * The picture did not have title in home page, it made user mentioned he need to guess where this place is. (T. Milin, 2022)
-* The user wanted to know the current information of city or place. ¬(T. Milin, 2022)
+* The user wanted to know the current information of city or place. (T. Milin, 2022)
 * The user said there is not have recommended place in introduction page. (Ciella, 2022)
 * Ability to have more pictures to browse, like the photo album function with the next option. (Ciella, 2022)
 * Ability to have search bar in introduction page. (Ciella, 2022)
