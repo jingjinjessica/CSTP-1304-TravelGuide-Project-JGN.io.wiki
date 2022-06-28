@@ -36,6 +36,13 @@ Location Information
 Souvenir Shop
 ![JGN_Souvenir_Shop_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Souvenir%20Shop-Mobile%20view.png)
 
+## Service Map
+History Information
+
+Map
+
+Souvenir
+
 ## Interactive ProtoType Video
 
 Youtube video Link: [Video link](https://youtu.be/QpWPy618Ftk)
