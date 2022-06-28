@@ -37,12 +37,17 @@ Souvenir Shop
 ![JGN_Souvenir_Shop_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Souvenir%20Shop-Mobile%20view.png)
 
 ## Service Map
-History Information
 
-Map
 
-Souvenir
-<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Service_Map/Service_map_Hirstory_information.png"/>
+* Map
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Service_Map/Service_map_Map.jpg"/>
+
+* Souvenir
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Service_Map/Service_map_Souvenir.jpg"/>
+
+* History Information
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Service_Map/Service_map_Hirstory_information.jpg"/>
+
 ## Interactive ProtoType Video
 
 Youtube video Link: [Video link](https://youtu.be/QpWPy618Ftk)
