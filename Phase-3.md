@@ -24,19 +24,19 @@ However, after observing the user testing, I began to understand that even while
 
 In this task activity, we presented the test participants with a brief scenario in which they desired to visit Beijing but had never been there before. They, therefore, sought advice on places to visit in Beijing, such as eateries, shopping centers, hotels, and tourist sites. Although all of the test participants were able to finish the work swiftly, they gave us some comments during the session.
 
-First User: Celina
+First User: Celina　(2022)
 
 Celina first typed "restaurant" inside the search bar when she first used it. Our search mechanism was based on the name of the location since she wanted to learn more about the restaurant; as a result, it returned the incorrect search results. This gave us the idea to use more keywords in our search than just the address.
 
 Second, Celina proposed that we add a title to the left side of the content bar. She explained that she initially had no idea what the image on the left side of the content bar was for it until she clicked on it, at which point it became obvious that it was a store recommendation. She then reasoned that it would be a good idea to use a title to reduce this annoyance.
 
-Second User: Tome 
+Second User: Tome (2022)
 
 Tome's suggestion on the left column is to add the number of recommendations of the same type of merchants to allow users to compare and choose instead of just one.
 
 Tome said he likes our route recommendation feature, but since we only have walking routes now, he would like to see us add more other routes such as public transportation routes.
 
-Third User: Ciella
+Third User: Ciella (2022)
 
 Ciella stated that she preferred to see brief details about the merchant in the suggestion area rather than simply a photo, such as a name, address, and business hours. But now, if she wants to access that information, she must click on each image, which is a somewhat time-consuming process. She also offered further recommendations for this functionality, like the ability to categorize merchants.
 
