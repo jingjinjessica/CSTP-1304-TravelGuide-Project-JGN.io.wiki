@@ -12,8 +12,13 @@
 
 
 ## Lo-fi Wireframing
+HomePage
 ![JGN_Home_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Home_Lofi.JPG)
+
+Map
 ![JGN_Map_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Map_Lofi.JPG)
+
+History Information
 ![JGN_Souvenir_Lofi](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/890e9dd834bfe942647fa34df62b6aac576037f6/LoFi_Wirefarming/JGN_Souvenir_Lofi.JPG)
 
 ## Hi-fi Wireframing
