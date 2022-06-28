@@ -42,7 +42,7 @@ History Information
 Map
 
 Souvenir
-
+<img src="https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Service_Map/Service_map_Hirstory_information.png"/>
 ## Interactive ProtoType Video
 
 Youtube video Link: [Video link](https://youtu.be/QpWPy618Ftk)
