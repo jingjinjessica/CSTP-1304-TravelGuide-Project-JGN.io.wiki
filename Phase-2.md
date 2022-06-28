@@ -12,7 +12,7 @@
 
 
 ## Lo-fi Wireframing
-
+![JGN_Lofi_Wireframing](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/LoFi_Wirefarming/new-lofi.JPG)
 
 ## Hi-fi Wireframing
 ![JGN_Hifi_Wireframing](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Hifi%20Wireframing/Hifi-Wireframing.png)
