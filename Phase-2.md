@@ -19,7 +19,7 @@
 
 ## Hi-fi Wireframing
 ![JGN_Hifi_Mobile](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Hifi%20Wireframing/Hifi-Wireframing.png)
-![JGN_Hifi_Dekstop](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/dd056816e4a91add9a543c440eaecfcdc9c2efed/Hifi%20Wireframing/Hifi-Wireframing.png)
+![JGN_Hifi_Dekstop](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/dd056816e4a91add9a543c440eaecfcdc9c2efed/Hifi%20Wireframing/Hifi_Desktop_ver.JPG)
 
 ## Wireflow Diagrams
 Direction and nearby location 
