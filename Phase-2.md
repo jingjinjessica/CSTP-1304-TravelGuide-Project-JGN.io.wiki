@@ -28,7 +28,7 @@ Direction and nearby location
 ![JGN-Nearby-Location-Moblie](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/e21805ab44c8527f3272e729af18c9e901ad4249/Wireflow/Wireflow-Nearby-Laction-Moblie.JPG)
 
 History Information
-![JGN_Information_Mobile_view]()
+![JGN_Information_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/New_desktop_history_information_wireflow.png)
 
 Souvenir Shop
 ![JGN_Souvenir_Shop_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Souvenir%20Shop-Mobile%20view.png)
