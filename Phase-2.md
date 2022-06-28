@@ -18,7 +18,7 @@
 ![JGN_Lofi_Dekstop](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/5771cd78d38a033b5e653b487373ed64f802ee5e/LoFi_Wirefarming/lofi_Dekstop.JPG)
 
 ## Hi-fi Wireframing
-![JGN_Hifi_Mobile](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Hifi%20Wireframing/Hifi-Wireframing.png)
+![JGN_Hifi_Mobile](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/a44ae6fe1fa733442bcc572f891b92932bc6a3c6/Hifi%20Wireframing/Updated_Hifi_Mobile.JPG)
 ![JGN_Hifi_Dekstop](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/dd056816e4a91add9a543c440eaecfcdc9c2efed/Hifi%20Wireframing/Hifi_Desktop_ver.JPG)
 
 ## Wireflow Diagrams
