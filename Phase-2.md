@@ -19,17 +19,17 @@
 
 ## Hi-fi Wireframing
 ![JGN_Hifi_Mobile](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/a44ae6fe1fa733442bcc572f891b92932bc6a3c6/Hifi%20Wireframing/Updated_Hifi_Mobile.JPG)
-![JGN_Hifi_Dekstop](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/dd056816e4a91add9a543c440eaecfcdc9c2efed/Hifi%20Wireframing/Hifi_Desktop_ver.JPG)
+![JGN_Hifi_Dekstop](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Hifi%20Wireframing/Updated_Hifi_Desktop.JPG)
 
 ## Wireflow Diagrams
-Direction and nearby location 
+* Direction and nearby location 
 ![JGN-Routes_Desktop_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/f1b9477cf810c6d5f91c40cc0be84a93b2310a47/Wireflow/Wireflow%20Nearby%20Loction.JPG)
 ![JGN-Nearby-Location-Moblie](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/e21805ab44c8527f3272e729af18c9e901ad4249/Wireflow/Wireflow-Nearby-Laction-Moblie.JPG)
 
-History Information
+* History Information
 ![JGN_Information_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/New_desktop_history_information_wireflow.png)
 
-Souvenir Shop
+* Souvenir Shop
 ![JGN_Souvenir_Shop_Mobile_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Souvenir%20Shop-Mobile%20view.png)
 
 ## Service Map
