@@ -169,5 +169,5 @@ __Recommendation:__
 |Member|Mark|Comment|Work Contributed|
 |:--:|:--:|--|--|
 |Nicole|4|I did the UX Law, scenario report, UX testing based for my part of scenario. For the rest of the sections, we did everything together as a group.|UX Law, Scenario report, UX testing, Group report|
-|Tze Ching|3|I did the UX Law, scenario report, UX testing based for my part of scenario. For the rest of the sections, we did everything together as a group.|UX Law, Scenario report, UX testing, Group report|
-|Jessica|3|I did the UX Law, scenario report, UX testing based for my part of scenario. For the rest of the sections, we did everything together as a group.|UX Law, Scenario report, UX testing, Group report|
+|Tze Ching|3|I did the each of requirement based for my scenario. In fact, we did everything together as a group.|UX Law, Scenario report, UX testing, Group report|
+|Jessica|3|We did every part together as a group. I also focus on my scenario.|UX Law, Scenario report, UX testing, Group report|
