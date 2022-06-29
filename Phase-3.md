@@ -102,7 +102,7 @@ miscommunication).
 > * Map
     > * Based on the feedback from the ux testing, we can add public transportation route recommendations on the map page. Adding this feature will increase the ease of use and improve the user experience, extending the time users spend on our website.
     > * Adding a Carteret to the content bar on the left side of the map page makes our nearby recommended merchants look more organized.
-> * History information
+  * History information
   > * Making images more functional such as switching functions and simplifying the text content.
   > * List of recommended attractions and connect with their description page.
   > * Adding current events happening in the city or location.
