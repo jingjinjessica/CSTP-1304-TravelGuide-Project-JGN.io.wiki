@@ -168,6 +168,6 @@ __Recommendation:__
 
 |Member|Mark|Comment|Work Contributed|
 |--|--|--|--|
-|Nicole|4|We did everything together bruh|UX LAW, Scenario report, UX testing, Group report|
-|Tze Ching|3||UX LAW, Scenario report, UX testing, Group report|
-|Jessica|3||UX LAW, Scenario report, UX testing, Group report|
+|Nicole|4|I did the UX Law, scenario report, UX testing based for my part of scenario. For the rest of the sections, we did everything together as a group.|UX Law, Scenario report, UX testing, Group report|
+|Tze Ching|3||UX Law, Scenario report, UX testing, Group report|
+|Jessica|3||UX Law, Scenario report, UX testing, Group report|
