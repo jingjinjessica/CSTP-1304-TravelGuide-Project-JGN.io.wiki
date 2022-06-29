@@ -168,6 +168,6 @@ __Recommendation:__
 
 |Member|Mark|Comment|Work Contributed|
 |--|--|--|--|
-|Nicole||We did everything together|UX LAW, Scenario report, UX testing, Group report|
+|Nicole||We did everything together bruh|UX LAW, Scenario report, UX testing, Group report|
 |Tze Ching|||UX LAW, Scenario report, UX testing, Group report|
 |Jessica|||UX LAW, Scenario report, UX testing, Group report|
