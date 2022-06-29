@@ -94,18 +94,18 @@ in-person, using a remote app like “zoom”, it has a 40 minutes time limit. D
 in-person solves any observation and communication issues (body language, eye contact and
 miscommunication).
 * Improvement
-> * Souvenir
-    > * Payment system for ordering online
-    > * Brief description of the souvenir item and the souvenir stock
-    > * Location of where to find the souvenir item
-    > * Add more filter for the souvenir items to make it easier to find
-> * Map
-    > * Based on the feedback from the ux testing, we can add public transportation route recommendations on the map page. Adding this feature will increase the ease of use and improve the user experience, extending the time users spend on our website.
-    > * Adding a Carteret to the content bar on the left side of the map page makes our nearby recommended merchants look more organized.
+  * Souvenir
+    * Payment system for ordering online
+    * Brief description of the souvenir item and the souvenir stock
+    * Location of where to find the souvenir item
+    * Add more filter for the souvenir items to make it easier to find
+  * Map
+    * Based on the feedback from the ux testing, we can add public transportation route recommendations on the map page. Adding this feature will increase the ease of use and improve the user experience, extending the time users spend on our website.
+    * Adding a Carteret to the content bar on the left side of the map page makes our nearby recommended merchants look more organized.
   * History information
-  > * Making images more functional such as switching functions and simplifying the text content.
-  > * List of recommended attractions and connect with their description page.
-  > * Adding current events happening in the city or location.
+    * Making images more functional such as switching functions and simplifying the text content.
+    * List of recommended attractions and connect with their description page.
+    * Adding current events happening in the city or location.
 
 ## Scenario Testing Raw Data
 ### Usability Test Plan
