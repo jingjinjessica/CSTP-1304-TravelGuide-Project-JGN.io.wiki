@@ -23,7 +23,6 @@
 
 ## Wireflow Diagrams
 Direction and nearby location 
-![JGN_Information_Desktop_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/main/Wireflow/Information-desktop%20view.png)
 ![JGN-Routes_Desktop_view](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/f1b9477cf810c6d5f91c40cc0be84a93b2310a47/Wireflow/Wireflow%20Nearby%20Loction.JPG)
 ![JGN-Nearby-Location-Moblie](https://github.com/jingjinjessica/CSTP-1304-TravelGuide-Project-JGN.io/blob/e21805ab44c8527f3272e729af18c9e901ad4249/Wireflow/Wireflow-Nearby-Laction-Moblie.JPG)
 
